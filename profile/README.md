@@ -104,14 +104,16 @@
 
 <table width="100%">
 <tr>
-<th width="33%" align="center">Frontend</th>
-<th width="34%" align="center">Backend</th>
-<th width="33%" align="center">Infra</th>
+<th width="25%" align="center">Frontend</th>
+<th width="25%" align="center">Backend</th>
+<th width="25%" align="center">Infra</th>
+<th width="25%" align="center">Assets · Video</th>
 </tr>
 <tr align="center">
-<td><a href="https://github.com/KangGyeongGu"><img src="https://img.shields.io/badge/강경구-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="강경구"></a><br><img src="https://img.shields.io/badge/하기환-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="하기환"></td>
+<td><a href="https://github.com/KangGyeongGu"><img src="https://img.shields.io/badge/강경구-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="강경구"></a><br><a href="https://github.com/hgh9940"><img src="https://img.shields.io/badge/하기환-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="하기환"></a></td>
 <td><a href="https://github.com/Yeonsu-Sim"><img src="https://img.shields.io/badge/심연수-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="심연수"></a><br><a href="https://github.com/Yun-tellije"><img src="https://img.shields.io/badge/윤정은-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="윤정은"></a><br><a href="https://github.com/nove1080"><img src="https://img.shields.io/badge/나제법-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="나제법"></a><br><a href="https://github.com/KangGyeongGu"><img src="https://img.shields.io/badge/강경구-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="강경구"></a></td>
 <td><a href="https://github.com/nove1080"><img src="https://img.shields.io/badge/나제법-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="나제법"></a></td>
+<td><a href="https://github.com/2dirctrix"><img src="https://img.shields.io/badge/이준선-9B59B6?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="이준선"></a></td>
 </tr>
 </table>
 
